@@ -1,0 +1,6 @@
+roc-army-weapons-classroom/
+├── index.html          # 3D 戰術教室主程式（已整合 RWD 自適應面板與 PWA 註冊）
+├── manifest.json       # PWA 應用程式資訊與安裝設定檔
+├── sw.js               # Service Worker 離線快取與 CDN 資源快取腳本
+├── icon.svg            # 向量軍徽圖示（支援任意解析度縮放與桌面捷徑）
+└── README.md           # GitHub 專案說明文件與部署指南
